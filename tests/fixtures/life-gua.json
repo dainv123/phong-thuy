@@ -1,0 +1,107 @@
+{
+  "lib": "@nhatnguyet/fengshui",
+  "version": "0.4.0",
+  "engineVersion": "2.3.0",
+  "yearBoundary": "lunar-new-year",
+  "yearBoundaryNote": "Life gua uses Vietnamese lunar New Year (Tết) at UTC+7. Books that turn the year at Lập Xuân differ for births between the two dates.",
+  "cases": [
+    {
+      "birth": "1990-09-19",
+      "gender": "female",
+      "number": 8,
+      "trigramId": "gen",
+      "group": "west",
+      "lunarYear": 1990
+    },
+    {
+      "birth": "1990-09-19",
+      "gender": "male",
+      "number": 1,
+      "trigramId": "kan",
+      "group": "east",
+      "lunarYear": 1990
+    },
+    {
+      "birth": "1990-01-20",
+      "gender": "male",
+      "number": 2,
+      "trigramId": "kun",
+      "group": "west",
+      "lunarYear": 1989,
+      "hasNote": true
+    },
+    {
+      "birth": "1985-06-15",
+      "gender": "female",
+      "number": 9,
+      "trigramId": "li",
+      "group": "east",
+      "lunarYear": 1985
+    },
+    {
+      "birth": "2000-12-25",
+      "gender": "male",
+      "number": 9,
+      "trigramId": "li",
+      "group": "east",
+      "lunarYear": 2000
+    },
+    {
+      "birth": "1975-03-08",
+      "gender": "female",
+      "number": 8,
+      "trigramId": "gen",
+      "group": "west",
+      "lunarYear": 1975
+    },
+    {
+      "birth": "1968-11-11",
+      "gender": "male",
+      "number": 2,
+      "trigramId": "kun",
+      "group": "west",
+      "lunarYear": 1968
+    },
+    {
+      "birth": "2010-02-14",
+      "gender": "female",
+      "number": 7,
+      "trigramId": "dui",
+      "group": "west",
+      "lunarYear": 2010
+    },
+    {
+      "birth": "1955-07-01",
+      "gender": "male",
+      "number": 9,
+      "trigramId": "li",
+      "group": "east",
+      "lunarYear": 1955
+    },
+    {
+      "birth": "1995-04-04",
+      "gender": "female",
+      "number": 1,
+      "trigramId": "kan",
+      "group": "east",
+      "lunarYear": 1995
+    },
+    {
+      "birth": "1988-08-08",
+      "gender": "male",
+      "number": 3,
+      "trigramId": "zhen",
+      "group": "east",
+      "lunarYear": 1988
+    },
+    {
+      "birth": "2005-01-05",
+      "gender": "female",
+      "number": 1,
+      "trigramId": "kan",
+      "group": "east",
+      "lunarYear": 2004,
+      "hasNote": true
+    }
+  ]
+}

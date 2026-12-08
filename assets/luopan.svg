@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none" aria-hidden="true">
+  <defs>
+    <radialGradient id="disc" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#f4f7f2"/>
+      <stop offset="55%" stop-color="#d7e3d8"/>
+      <stop offset="100%" stop-color="#9fb8a6"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4a35a"/>
+      <stop offset="50%" stop-color="#8d7340"/>
+      <stop offset="100%" stop-color="#d7b872"/>
+    </linearGradient>
+  </defs>
+  <circle cx="400" cy="400" r="360" fill="url(#disc)" opacity="0.9"/>
+  <circle cx="400" cy="400" r="340" stroke="url(#ring)" stroke-width="10" opacity="0.85"/>
+  <circle cx="400" cy="400" r="300" stroke="#16352b" stroke-width="1.5" opacity="0.25"/>
+  <circle cx="400" cy="400" r="250" stroke="#16352b" stroke-width="1" opacity="0.2"/>
+  <circle cx="400" cy="400" r="180" stroke="#16352b" stroke-width="1.5" opacity="0.28"/>
+  <circle cx="400" cy="400" r="110" stroke="url(#ring)" stroke-width="3" opacity="0.7"/>
+  <g stroke="#16352b" stroke-width="1.2" opacity="0.35">
+    <line x1="400" y1="60" x2="400" y2="740"/>
+    <line x1="60" y1="400" x2="740" y2="400"/>
+    <line x1="145" y1="145" x2="655" y2="655"/>
+    <line x1="655" y1="145" x2="145" y2="655"/>
+  </g>
+  <g fill="#16352b" font-family="Georgia, serif" font-size="28" text-anchor="middle" opacity="0.55">
+    <text x="400" y="108">N</text>
+    <text x="400" y="712">B</text>
+    <text x="108" y="410">T</text>
+    <text x="692" y="410">Đ</text>
+  </g>
+  <polygon points="400,150 412,230 400,214 388,230" fill="#c4a35a"/>
+  <circle cx="400" cy="400" r="18" fill="#16352b"/>
+  <circle cx="400" cy="400" r="8" fill="#f4f7f2"/>
+</svg>

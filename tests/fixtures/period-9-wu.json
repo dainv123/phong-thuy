@@ -1,0 +1,29 @@
+{
+  "lib": "@nhatnguyet/fengshui",
+  "version": "0.4.0",
+  "source": "Package README example: flyingStarChart({ period: 9, facing: \"wu\" }) — mountain/facing / base with south on top: 63/8 18/4 81/6 | 72/7 54/9 36/2 | 27/3 99/5 45/1",
+  "input": { "period": 9, "facing": "wu" },
+  "expect": {
+    "pattern": "double-sitting",
+    "sittingId": "zi",
+    "facingId": "wu",
+    "sittingPalace": 1,
+    "facingPalace": 9,
+    "palaces": [
+      { "palace": 1, "base": 5, "mountain": 9, "facing": 9 },
+      { "palace": 2, "base": 6, "mountain": 8, "facing": 1 },
+      { "palace": 3, "base": 7, "mountain": 7, "facing": 2 },
+      { "palace": 4, "base": 8, "mountain": 6, "facing": 3 },
+      { "palace": 5, "base": 9, "mountain": 5, "facing": 4 },
+      { "palace": 6, "base": 1, "mountain": 4, "facing": 5 },
+      { "palace": 7, "base": 2, "mountain": 3, "facing": 6 },
+      { "palace": 8, "base": 3, "mountain": 2, "facing": 7 },
+      { "palace": 9, "base": 4, "mountain": 1, "facing": 8 }
+    ],
+    "southOnTopRow": [
+      ["63/8", "18/4", "81/6"],
+      ["72/7", "54/9", "36/2"],
+      ["27/3", "99/5", "45/1"]
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+# Static Phong Thủy — Cloudflare deploy
+#
+# Dashboard (Workers Builds / custom deploy):
+#   Deploy command = npx wrangler deploy   (or: npm run deploy)
+#
+# Local: npm run preview | npx wrangler deploy --dry-run
+
+name = "phong-thuy"
+compatibility_date = "2025-12-01"
+
+# Static assets at repo root (index.html, css/, js/, assets/, _headers)
+[assets]
+directory = "."
