@@ -1,0 +1,220 @@
+/*
+ * Design tokens — Phong Thủy
+ * landing-page-design (type scale, spacing, radii, motion) + baseline-ui
+ * (compositor-only motion, prefers-reduced-motion, tabular-nums)
+ * Distinct from Lịch Việt: cool mist stone + forest ink + brass, light surface.
+ */
+
+:root {
+  /* Color — cool mist / forest ink / brass (not teal calendar, not purple, not cream) */
+  --color-bg-0: #e8eee8;
+  --color-bg-1: #f3f6f2;
+  --color-bg-2: #dfe8e1;
+  --color-ink: #12241d;
+  --color-ink-soft: #2a4036;
+  --color-text: #1a2e25;
+  --color-text-muted: #5a6f64;
+  --color-text-faint: #7d9086;
+  --color-line: rgba(18, 36, 29, 0.1);
+  --color-line-strong: rgba(18, 36, 29, 0.18);
+  --color-forest: #16352b;
+  --color-forest-deep: #0e241c;
+  --color-moss: #3d6b54;
+  --color-brass: #a8843d;
+  --color-brass-soft: #c4a35a;
+  --color-good: #2f6b4f;
+  --color-bad: #8a3d3d;
+  --color-surface: rgba(255, 255, 255, 0.72);
+  --color-surface-solid: #f7faf6;
+  --color-focus: #3d6b54;
+  --gradient-brand-text: linear-gradient(90deg, #12241d 0%, #5a6f64 100%);
+  --gradient-mist: radial-gradient(120% 80% at 70% 20%, #f7faf6 0%, #e2ebe3 42%, #c9d8cd 100%);
+
+  /* Typography — Outfit (expressive geometric); Syne for brand mark */
+  --font-sans: "Outfit", "Segoe UI", sans-serif;
+  --font-display: "Syne", "Outfit", sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+
+  --leading-xs: 1rem;
+  --leading-sm: 1.25rem;
+  --leading-base: 1.5rem;
+  --leading-lg: 1.75rem;
+  --leading-xl: 1.75rem;
+  --leading-2xl: 2rem;
+  --leading-3xl: 2.25rem;
+  --leading-4xl: 2.5rem;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing — landing-page-design B2 */
+  --space-0: 0;
+  --space-25: 0.125rem;
+  --space-50: 0.25rem;
+  --space-75: 0.5rem;
+  --space-100: 0.75rem;
+  --space-200: 1rem;
+  --space-300: 1.5rem;
+  --space-400: 2rem;
+  --space-500: 2.5rem;
+  --space-600: 3rem;
+  --space-700: 4rem;
+  --space-800: 5rem;
+  --space-900: 6rem;
+
+  /* Radii — Tailwind-aligned */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  /* Motion — landing-page-design B7 */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 300ms;
+  --duration-base: 500ms;
+  --duration-slow: 700ms;
+
+  --shadow-soft: 0 12px 40px rgba(18, 36, 29, 0.08);
+  --max-copy: 42.5rem; /* 680px */
+  --content-width: 72rem;
+}
+
+/* Named text styles */
+.heading-brand {
+  font-family: var(--font-display);
+  font-size: clamp(var(--text-5xl), 9vw, var(--text-6xl));
+  line-height: 1;
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  background: var(--gradient-brand-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.heading-1 {
+  font-size: var(--text-6xl);
+  line-height: 1;
+  font-weight: var(--weight-semibold);
+  text-wrap: balance;
+}
+
+.heading-2 {
+  font-size: var(--text-5xl);
+  line-height: 1;
+  font-weight: var(--weight-semibold);
+  text-wrap: balance;
+}
+
+.heading-3 {
+  font-size: var(--text-4xl);
+  line-height: var(--leading-4xl);
+  font-weight: var(--weight-semibold);
+  text-wrap: balance;
+}
+
+.heading-4 {
+  font-size: var(--text-3xl);
+  line-height: var(--leading-3xl);
+  font-weight: var(--weight-semibold);
+  text-wrap: balance;
+}
+
+.heading-5 {
+  font-size: var(--text-2xl);
+  line-height: var(--leading-2xl);
+  font-weight: var(--weight-semibold);
+  text-wrap: balance;
+}
+
+.heading-6 {
+  font-size: var(--text-xl);
+  line-height: var(--leading-xl);
+  font-weight: var(--weight-semibold);
+}
+
+.title-1 {
+  font-size: var(--text-xl);
+  line-height: var(--leading-xl);
+  font-weight: var(--weight-medium);
+}
+
+.title-2 {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: var(--weight-medium);
+}
+
+.title-3 {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  font-weight: var(--weight-medium);
+}
+
+.body-3 {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  font-weight: var(--weight-regular);
+  text-wrap: pretty;
+}
+
+.body-5 {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-medium);
+}
+
+.body-6 {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-regular);
+  text-wrap: pretty;
+}
+
+.button-md {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  font-weight: var(--weight-semibold);
+}
+
+.button-sm {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+}
+
+.caption-3 {
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.caption-5 {
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-regular);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 1ms;
+    --duration-base: 1ms;
+    --duration-slow: 1ms;
+  }
+}

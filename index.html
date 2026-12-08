@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Phong Thủy — tra cứu Bát Trạch (quái mệnh, tám hướng) và Huyền Không phi tinh theo @nhatnguyet/fengshui. Năm mệnh quay tại Tết Việt Nam."
+    />
+    <meta name="theme-color" content="#e8eee8" />
+    <meta property="og:title" content="Phong Thủy" />
+    <meta
+      property="og:description"
+      content="Bát Trạch và phi tinh trên trình duyệt. Trường phái Nhật Nguyệt: năm mệnh theo Tết VN."
+    />
+    <title>Phong Thủy — Bát Trạch &amp; Phi tinh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./css/app.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Bỏ qua nội dung</a>
+
+    <div class="site">
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a class="nav-brand" href="#top">Phong Thủy</a>
+        <a href="#cong-cu">Công cụ</a>
+        <a href="#quy-uoc">Quy ước</a>
+      </nav>
+
+      <header class="hero" id="top">
+        <div class="hero-visual" aria-hidden="true">
+          <img src="./assets/luopan.svg" alt="" width="800" height="800" />
+        </div>
+        <div class="hero-copy">
+          <p class="hero-kicker caption-3">La bàn · Bát Trạch · Phi tinh</p>
+          <h1 class="heading-brand">Phong Thủy</h1>
+          <p class="hero-lead body-3">
+            Tra quái mệnh theo năm sinh và tám hướng tốt xấu, rồi xem chín cung phi tinh theo vận và hướng nhà.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary button-md" href="#cong-cu">Xem Bát Trạch</a>
+            <a class="btn btn-ghost button-md" href="#phi-tinh">Mở phi tinh</a>
+          </div>
+        </div>
+      </header>
+
+      <section class="tagline reveal" aria-label="Khẩu hiệu">
+        <p id="tagline-text">
+          Hướng đúng theo bảng trường phái, không đoán số phận.
+        </p>
+      </section>
+
+      <main id="main">
+        <section class="tools reveal" id="cong-cu" aria-labelledby="tools-heading">
+          <div class="section-head">
+            <p class="caption-3">Công cụ</p>
+            <h2 class="heading-4" id="tools-heading">Tính trên trình duyệt</h2>
+            <p class="body-6">
+              Dùng thư viện <code>@nhatnguyet/fengshui@0.4.0</code>. Kết quả theo quy tắc trường phái, không phải hiệu ứng đã kiểm chứng.
+            </p>
+          </div>
+
+          <div class="tool-tabs" role="tablist" aria-label="Chọn công cụ">
+            <button
+              class="tool-tab button-sm"
+              id="tab-bat-trach"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-bat-trach"
+            >
+              Bát Trạch
+            </button>
+            <button
+              class="tool-tab button-sm"
+              id="tab-phi-tinh"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-phi-tinh"
+            >
+              Phi tinh
+            </button>
+          </div>
+
+          <div
+            class="panel is-active"
+            id="panel-bat-trach"
+            role="tabpanel"
+            aria-labelledby="tab-bat-trach"
+          >
+            <div class="panel-grid">
+              <form class="form" id="form-bat-trach">
+                <div class="field">
+                  <label class="caption-3" for="birth-date">Ngày sinh dương lịch</label>
+                  <input id="birth-date" name="birth" type="date" required value="1990-09-19" />
+                </div>
+                <fieldset class="field" style="border: 0; padding: 0; margin: 0">
+                  <legend class="caption-3">Giới tính</legend>
+                  <div class="gender-row">
+                    <label class="gender-option">
+                      <input type="radio" name="gender" value="female" checked />
+                      <span class="button-sm">Nữ</span>
+                    </label>
+                    <label class="gender-option">
+                      <input type="radio" name="gender" value="male" />
+                      <span class="button-sm">Nam</span>
+                    </label>
+                  </div>
+                </fieldset>
+                <button class="btn btn-primary button-md" type="submit">Tính quái mệnh</button>
+                <p class="caption-5">
+                  Năm âm lịch quay tại Tết Việt Nam (UTC+7). Người sinh trước Tết thuộc năm trước.
+                </p>
+              </form>
+
+              <div class="result" id="result-bat-trach" aria-live="polite">
+                <p class="result-empty body-6">Nhập ngày sinh để xem quái số và tám hướng.</p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="panel"
+            id="panel-phi-tinh"
+            role="tabpanel"
+            aria-labelledby="tab-phi-tinh"
+            hidden
+          >
+            <div class="panel-grid">
+              <form class="form" id="form-phi-tinh">
+                <div class="field">
+                  <label class="caption-3" for="period">Vận (Tam Nguyên)</label>
+                  <select id="period" name="period">
+                    <option value="7">Vận 7 (1984–2003)</option>
+                    <option value="8">Vận 8 (2004–2023)</option>
+                    <option value="9" selected>Vận 9 (2024–2043)</option>
+                    <option value="1">Vận 1</option>
+                    <option value="2">Vận 2</option>
+                    <option value="3">Vận 3</option>
+                    <option value="4">Vận 4</option>
+                    <option value="5">Vận 5</option>
+                    <option value="6">Vận 6</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="caption-3" for="facing">Hướng nhà (sơn)</label>
+                  <select id="facing" name="facing">
+                    <option value="wu" selected>Ngọ (Nam)</option>
+                    <option value="zi">Tý (Bắc)</option>
+                    <option value="mao">Mão (Đông)</option>
+                    <option value="you">Dậu (Tây)</option>
+                    <option value="xun">Tốn (Đông Nam)</option>
+                    <option value="kun">Khôn (Tây Nam)</option>
+                    <option value="gen">Cấn (Đông Bắc)</option>
+                    <option value="qian">Càn (Tây Bắc)</option>
+                    <option value="chou">Sửu</option>
+                    <option value="yin">Dần</option>
+                    <option value="chen">Thìn</option>
+                    <option value="si">Tỵ</option>
+                    <option value="wei">Mùi</option>
+                    <option value="shen">Thân</option>
+                    <option value="xu">Tuất</option>
+                    <option value="hai">Hợi</option>
+                    <option value="jia">Giáp</option>
+                    <option value="yi">Ất</option>
+                    <option value="bing">Bính</option>
+                    <option value="ding">Đinh</option>
+                    <option value="geng">Canh</option>
+                    <option value="xin">Tân</option>
+                    <option value="ren">Nhâm</option>
+                    <option value="gui">Quý</option>
+                  </select>
+                </div>
+                <button class="btn btn-primary button-md" type="submit" id="phi-tinh">
+                  Vẽ chín cung
+                </button>
+                <p class="caption-5">
+                  Phái Thẩm (沈氏玄空), hướng thường. Chưa tính thay quái gần mép sơn.
+                </p>
+              </form>
+
+              <div class="result" id="result-phi-tinh" aria-live="polite">
+                <p class="result-empty body-6">Chọn vận và hướng để xem sơn · hướng · vận tinh.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="convention reveal" id="quy-uoc" aria-labelledby="convention-heading">
+          <div class="convention-box">
+            <h2 class="heading-5" id="convention-heading">Quy ước trường phái</h2>
+            <ul class="body-6">
+              <li>
+                <strong>Quái mệnh (Bát Trạch):</strong> năm âm lịch quay tại
+                <strong>Tết Nguyên đán Việt Nam</strong> (UTC+7), theo
+                <code>@nhatnguyet/fengshui</code>. Sách quay năm tại Lập Xuân sẽ khác vài ngày quanh Tết.
+              </li>
+              <li>
+                <strong>Vận và lưu niên:</strong> năm tính từ
+                <strong>Lập Xuân</strong> (khoảng 4 tháng 2). Vận 9 chạy 2024–2043.
+              </li>
+              <li>
+                <strong>Phi tinh:</strong> quy tắc phái Thẩm cho hướng thường. Lưới vẽ Nam phía trên như sách la bàn.
+              </li>
+              <li>
+                Đây là bảng quy tắc truyền thống, không thay lời thầy và không khẳng định hiệu ứng thực tế.
+              </li>
+            </ul>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p class="body-6">
+          Phong Thủy · engine Nhật Nguyệt (<code>@nhatnguyet/fengshui@0.4.0</code>, MIT) · deploy Cloudflare Workers Assets.
+        </p>
+        <p class="caption-5">
+          Xem thêm <a href="./docs/school.md">docs/school.md</a> và chạy <code>npm run smoke</code> để kiểm fixture vàng.
+        </p>
+      </footer>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
